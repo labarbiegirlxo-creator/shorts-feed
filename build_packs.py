@@ -30,7 +30,7 @@ for pack in cfg["packs"]:
                "--count", str(pack.get("count", 5000)), "--min-ok", "1",
                "--regions", pack.get("regions", "US,CA"), "--lang", pack.get("lang", "en")]
         for flag, key in (("--per-channel", "per_channel"), ("--min-subs", "min_subs"), ("--min-views", "min_views"),
-                          ("--max-channels", "max_channels"), ("--budget", "budget"),
+                          ("--max-channels", "max_channels"), ("--budget", "budget"), ("--chart-pages", "chart_pages"),
                           ("--max-uploads-per-day", "max_uploads_per_day")):
             if key in pack:
                 cmd += [flag, str(pack[key])]
